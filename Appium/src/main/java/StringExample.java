@@ -4,18 +4,20 @@ public class StringExample {
 
         // String literal (String Pool)
         String s1 = "Machado";
-        String s5 = "Parobé";
 
         // Criação com new (fora do String Pool)
         String s2 = new String("Welcome");
         String s3 = new String("Welcome");
 
-        // Split por espaço (palavras)
         String s = "Jeison Rodrigo Machado";
-        String[] splittedString = s.split(" ");
 
-        System.out.println(splittedString[1]); // Rodrigo
-        System.out.println(splittedString[0]);
-        System.out.println(splittedString[2]);
+        // Remove o sobrenome "Machado"
+        String[] result = s.split("Machado");
+        System.out.println(result[0].trim()); // Jeison Rodrigo
+
+        // Percorrendo a String caractere por caractere
+        for (int i = 0; i < s.length(); i++) {
+            System.out.println(s.charAt(i));
+        }
     }
 }
